@@ -1,0 +1,58 @@
+/* Hide result and reference cards initially */
+#fluidBreakdownCard,
+#referenceCard {
+    display: none;
+}
+
+/* Blood section */
+.blood-section {
+    display: none;
+    margin-top: 10px;
+}
+
+/* Divider */
+.blood-divider {
+    margin: 20px 0;
+    border: none;
+    border-top: 2px solid #c0392b;
+}
+
+body.dark .blood-divider {
+    border-top-color: #ff6b6b;
+}
+
+/* Center reference card content */
+#referenceCard {
+    text-align: center;
+}
+
+/* Back arrow */
+.back-link {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #007bff;
+    background-color: #ffffff;
+    padding: 6px 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 1000;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.back-link:hover {
+    background-color: #e9f2ff;
+    transform: translateX(-3px);
+}
+
+body.dark .back-link {
+    background-color: #1e1e1e;
+    color: #66b2ff;
+}
+
+body.dark .back-link:hover {
+    background-color: #2a2a2a;
+}

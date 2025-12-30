@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Fluid & Blood Therapy References</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="reference.css">
+</head>
+
+<body>
+  <!-- Back arrow -->
+  <a href="fluid.html" class="back-link" aria-label="Back to Fluid Calculator">
+    ← Back
+  </a>
+
+  <!-- Dark mode toggle -->
+  <div class="darkmode-toggle">
+    <input type="checkbox" id="darkToggle">
+    <label for="darkToggle" class="switch"></label>
+  </div>
+
+  <div class="container">
+    <h1>Fluid & Blood Therapy – Reference Guide</h1>
+
+    <p class="intro-text">
+      This page documents the formulas, assumptions, and safety considerations
+      used in the Fluid Therapy Calculator.
+      The calculator is intended as a <strong>clinical decision support aid</strong>
+      and does not replace professional judgement or transfusion protocols.
+    </p>
+
+    <!-- FLUID FORMULAS -->
+    <div class="card">
+      <h2>Fluid Therapy – Core Formulas</h2>
+
+      <pre class="formula">
+Maintenance (mL/day) = Body weight (kg) × species maintenance rate
+
+Fluid deficit (mL) = Body weight (kg) × dehydration (%) × 1000
+
+Ongoing losses (mL) = Estimated losses (mL/hr) × hours
+
+Total fluid volume (mL) =
+Maintenance + Deficit + Ongoing losses ± Blood volume
+
+Infusion rate (mL/hr) = Total fluid volume ÷ hours
+      </pre>
+    </div>
+
+    <!-- MAINTENANCE TABLE -->
+    <div class="card">
+      <h2>Species Maintenance Fluid Requirements</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Species</th>
+            <th>Maintenance (mL/kg/day)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Dog</td><td>60</td></tr>
+          <tr><td>Cat</td><td>50</td></tr>
+          <tr><td>Horse</td><td>50</td></tr>
+          <tr><td>Sheep</td><td>40</td></tr>
+          <tr><td>Goat</td><td>45</td></tr>
+          <tr><td>Cattle</td><td>30</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- BLOOD VOLUME -->
+    <div class="card">
+      <h2>Blood Transfusion Volume Calculations</h2>
+
+      <pre class="formula">
+Average blood volume assumptions (mL/kg):
+
+Dog / Cat: 90
+Horse: 70
+Sheep / Goat / Cattle: 65
+
+Blood volume required (mL) =
+(Target PCV − Current PCV) ÷ Donor PCV ×
+(Blood volume × Body weight)
+      </pre>
+    </div>
+
+    <!-- IMPORTANT CLINICAL NOTE -->
+    <div class="card warning-note">
+      <h2>Important Clinical Note on Cross-Matching</h2>
+
+      <ul class="safety-list">
+        <li><strong>Cats:</strong> Must always be blood typed and cross-matched prior to transfusion.</li>
+        <li><strong>Dogs:</strong> Should be blood typed and cross-matched, especially for repeat transfusions.</li>
+        <li><strong>Horses:</strong> Have multiple blood group antigens; cross-matching is strongly recommended.</li>
+        <li><strong>Ruminants:</strong> Cross-matching is advised where possible, although first transfusions using same-species donors are often tolerated in field conditions.</li>
+      </ul>
+
+      <p class="note strong-note">
+        Blood volume calculations estimate transfusion volume only and do not replace
+        appropriate transfusion compatibility testing.
+      </p>
+    </div>
+
+    <footer class="app-footer">
+      <strong>References:</strong><br>
+      DiBartola, S.P. <em>Fluid, Electrolyte, and Acid–Base Disorders in Small Animal Practice</em>;<br>
+      BSAVA Manual of Canine and Feline Emergency and Critical Care;<br>
+      Merck Veterinary Manual;<br>
+      Radostits et al., <em>Veterinary Medicine</em>.
+    </footer>
+  </div>
+
+  <script src="reference.js"></script>
+</body>
+</html>

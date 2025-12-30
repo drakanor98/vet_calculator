@@ -1,0 +1,2101 @@
+{
+"Acepromazine": {
+"drugClass": "Phenothiazine tranquilizer",
+"description": "Sedative and tranquilizer used for premedication and restraint.",
+"reaction": "Sedation, hypotension, hypothermia, penile prolapse in horses.",
+"doseRate": {
+"dog": 0.5,
+"cat": 0.25,
+"horse": 0.4,
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral, IM, IV",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+"sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+"goat": { "meat": "Prohibited", "milk": "Prohibited" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Not approved for food-producing animals.",
+"ageRestrictions": "Avoid in very young, geriatric, or debilitated animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Acetylcysteine": {
+"drugClass": "Mucolytic / hepatoprotective",
+"description": "Used as a mucolytic and antidote for acetaminophen toxicity.",
+"reaction": "Vomiting, bronchospasm (inhaled), hypersensitivity (rare).",
+"doseRate": {
+"dog": 70,
+"cat": 70,
+"horse": null,
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": 50
+},
+"administrationRoute": "Oral, IV, Inhalation",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "caution",
+"withdrawalPeriod": {
+"cattle": { "meat": null, "milk": null },
+"sheep": { "meat": null, "milk": null },
+"goat": { "meat": null, "milk": null },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Not commonly used in food animals.",
+"ageRestrictions": "Dose adjust in neonates.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Albendazole": {
+"drugClass": "Benzimidazole anthelmintic",
+"description": "Broad-spectrum anthelmintic effective against nematodes and cestodes.",
+"reaction": "Bone marrow suppression, hepatotoxicity, teratogenicity.",
+"doseRate": {
+"dog": null,
+"cat": null,
+"horse": null,
+"cattle": 7.5,
+"sheep": 7.5,
+"goat": 7.5,
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral",
+"routeType": ["oral"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "27 days", "milk": "7 days" },
+"sheep": { "meat": "10 days", "milk": "7 days" },
+"goat": { "meat": "14 days", "milk": "7 days" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Avoid in first trimester of pregnancy.",
+"ageRestrictions": "Do not use in young or breeding animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Allopurinol": {
+"drugClass": "Xanthine oxidase inhibitor",
+"description": "Used in canine leishmaniasis and urate urolithiasis.",
+"reaction": "GI upset, xanthine urolith formation.",
+"doseRate": {
+"dog": 15,
+"cat": "Not used",
+"horse": null,
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral",
+"routeType": ["oral"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+"sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+"goat": { "meat": "Prohibited", "milk": "Prohibited" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Not approved for food-producing animals.",
+"ageRestrictions": "Ensure adequate hydration.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Amikacin": {
+"drugClass": "Aminoglycoside antibiotic",
+"description": "Potent bactericidal antibiotic for resistant infections.",
+"reaction": "Nephrotoxicity, ototoxicity.",
+"doseRate": {
+"dog": 15,
+"cat": 10,
+"horse": 10,
+"cattle": 10,
+"sheep": 10,
+"goat": 10,
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "IM, IV",
+"routeType": ["injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "28 days", "milk": "96 hours" },
+"sheep": { "meat": "28 days", "milk": "96 hours" },
+"goat": { "meat": "28 days", "milk": "96 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Use only under strict veterinary supervision.",
+"ageRestrictions": "Avoid in neonates; monitor renal function.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Amoxicillin": {
+"drugClass": "Aminopenicillin antibiotic",
+"description": "Broad-spectrum antibiotic for gram-positive and some gram-negative bacteria.",
+"reaction": "Vomiting, diarrhea, hypersensitivity.",
+"doseRate": {
+"dog": 15,
+"cat": 10,
+"horse": 10,
+"cattle": 10,
+"sheep": 10,
+"goat": 10,
+"poultry": 15,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral",
+"routeType": ["oral"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "14 days", "milk": "48 hours" },
+"sheep": { "meat": "10 days", "milk": "48 hours" },
+"goat": { "meat": "10 days", "milk": "48 hours" },
+"poultry": { "meat": "7 days", "eggs": "3 days" }
+},
+"foodAnimalRestriction": "Observe antimicrobial withdrawal periods.",
+"ageRestrictions": "Safe in young animals with dose adjustment.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Amphotericin B": {
+"drugClass": "Polyene antifungal",
+"description": "Used for severe systemic fungal infections.",
+"reaction": "Severe nephrotoxicity, fever, electrolyte imbalance.",
+"doseRate": {
+"dog": 0.5,
+"cat": 0.25,
+"horse": null,
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "IV (slow infusion)",
+"routeType": ["injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+"sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+"goat": { "meat": "Prohibited", "milk": "Prohibited" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Not approved for food animals.",
+"ageRestrictions": "Use only for life-threatening infections.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Atropine": {
+"drugClass": "Anticholinergic",
+"description": "Used for bradycardia and reduction of salivary secretions.",
+"reaction": "Tachycardia, ileus, mydriasis.",
+"doseRate": {
+"dog": 0.02,
+"cat": 0.01,
+"horse": 0.02,
+"cattle": 0.02,
+"sheep": 0.02,
+"goat": 0.02,
+"poultry": null,
+"rabbit": 0.02
+},
+"administrationRoute": "IM, IV, SC",
+"routeType": ["injection"],
+"rabbitSafety": "caution",
+"withdrawalPeriod": {
+"cattle": { "meat": "1 day", "milk": "24 hours" },
+"sheep": { "meat": "1 day", "milk": "24 hours" },
+"goat": { "meat": "1 day", "milk": "24 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Use only when clinically justified.",
+"ageRestrictions": "Use cautiously in neonates and geriatrics.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Benazepril": {
+"drugClass": "ACE inhibitor",
+"description": "Management of congestive heart failure and proteinuric kidney disease.",
+"reaction": "Hypotension, azotemia, hyperkalemia.",
+"doseRate": {
+"dog": 0.5,
+"cat": 0.5,
+"horse": null,
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": 0.25
+},
+"administrationRoute": "Oral",
+"routeType": ["oral"],
+"rabbitSafety": "caution",
+"withdrawalPeriod": {
+"cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+"sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+"goat": { "meat": "Prohibited", "milk": "Prohibited" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Not approved for food-producing animals.",
+"ageRestrictions": "Use cautiously in dehydrated or hypotensive animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Budesonide": {
+"drugClass": "Corticosteroid (locally acting)",
+"description": "IBD and airway inflammation with reduced systemic effects.",
+"reaction": "PU/PD, adrenal suppression (rare), GI upset.",
+"doseRate": {
+"dog": 3,
+"cat": 2,
+"horse": null,
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral, Inhalation",
+"routeType": ["oral"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+"sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+"goat": { "meat": "Prohibited", "milk": "Prohibited" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Not approved for food animals.",
+"ageRestrictions": "Avoid long-term use in growing animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Butorphanol": {
+"drugClass": "Opioid agonist–antagonist",
+"description": "Analgesic and antitussive for dogs, cats, horses, and ruminants.",
+"reaction": "Sedation, dysphoria, ataxia.",
+"doseRate": {
+"dog": 0.2,
+"cat": 0.4,
+"horse": 0.01,
+"cattle": 0.05,
+"sheep": 0.05,
+"goat": 0.05,
+"poultry": null,
+"rabbit": 0.1
+},
+"administrationRoute": "IM, IV, SC",
+"routeType": ["injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+"cattle": { "meat": "3 days", "milk": "24 hours" },
+"sheep": { "meat": "3 days", "milk": "24 hours" },
+"goat": { "meat": "3 days", "milk": "24 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Use under veterinary supervision only.",
+"ageRestrictions": "Use cautiously in neonates and debilitated animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Cabergoline": {
+"drugClass": "Dopamine agonist",
+"description": "Used for false pregnancy and suppression of lactation.",
+"reaction": "Vomiting, anorexia, lethargy.",
+"doseRate": {
+"dog": 5,
+"cat": 5,
+"horse": null,
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral",
+"routeType": ["oral"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+"sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+"goat": { "meat": "Prohibited", "milk": "Prohibited" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Not approved for food animals.",
+"ageRestrictions": "Avoid in pregnant animals unless indicated.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Calcium Gluconate": {
+"drugClass": "Electrolyte / mineral supplement",
+"description": "Treatment of hypocalcemia, eclampsia, and calcium channel blocker toxicity.",
+"reaction": "Bradycardia, arrhythmias if administered rapidly IV.",
+"doseRate": {
+"dog": 50,
+"cat": 50,
+"horse": 100,
+"cattle": 100,
+"sheep": 100,
+"goat": 100,
+"poultry": null,
+"rabbit": 50
+},
+"administrationRoute": "IV (slow), SC",
+"routeType": ["injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+"cattle": { "meat": "0 days", "milk": "0 hours" },
+"sheep": { "meat": "0 days", "milk": "0 hours" },
+"goat": { "meat": "0 days", "milk": "0 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "No withdrawal when used appropriately.",
+"ageRestrictions": "Use cautiously with cardiac disease.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Carprofen": {
+"drugClass": "NSAID (propionic acid derivative)",
+"description": "Pain and inflammation control, especially canine osteoarthritis.",
+"reaction": "GI ulceration, renal toxicity, hepatopathy.",
+"doseRate": {
+"dog": 2,
+"cat": "Contraindicated",
+"horse": null,
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral, SC",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+"sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+"goat": { "meat": "Prohibited", "milk": "Prohibited" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Not approved for food animals.",
+"ageRestrictions": "Avoid in dehydrated or renal-compromised patients.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Cefalexin": {
+"drugClass": "First-generation cephalosporin",
+"description": "Skin, soft tissue, and urinary tract infections.",
+"reaction": "Vomiting, diarrhea, hypersensitivity.",
+"doseRate": {
+"dog": 20,
+"cat": 15,
+"horse": null,
+"cattle": 10,
+"sheep": 10,
+"goat": 10,
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral",
+"routeType": ["oral"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "7 days", "milk": "72 hours" },
+"sheep": { "meat": "7 days", "milk": "72 hours" },
+"goat": { "meat": "7 days", "milk": "72 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Observe antimicrobial stewardship.",
+"ageRestrictions": "Safe in young animals with dose adjustment.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Cefazolin": {
+"drugClass": "First-generation cephalosporin",
+"description": "Perioperative prophylaxis and treatment of susceptible bacterial infections.",
+"reaction": "Hypersensitivity reactions, GI upset.",
+"doseRate": {
+"dog": 22,
+"cat": 22,
+"horse": null,
+"cattle": 10,
+"sheep": 10,
+"goat": 10,
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "IV, IM",
+"routeType": ["injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "4 days", "milk": "24 hours" },
+"sheep": { "meat": "4 days", "milk": "24 hours" },
+"goat": { "meat": "4 days", "milk": "24 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Observe antimicrobial stewardship.",
+"ageRestrictions": "Safe in young animals with dose adjustment.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Ceftriaxone": {
+"drugClass": "Third-generation cephalosporin",
+"description": "Broad-spectrum injectable cephalosporin for serious infections.",
+"reaction": "Injection site pain, hypersensitivity, biliary sludging.",
+"doseRate": {
+"dog": 25,
+"cat": 25,
+"horse": null,
+"cattle": "Restricted use",
+"sheep": "Restricted use",
+"goat": "Restricted use",
+"poultry": "Prohibited",
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "IV, IM",
+"routeType": ["injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "14 days", "milk": "72 hours" },
+"sheep": { "meat": "14 days", "milk": "72 hours" },
+"goat": { "meat": "14 days", "milk": "72 hours" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Critically important antimicrobial; restricted use only.",
+"ageRestrictions": "Use cautiously in neonates.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Chlorpheniramine": {
+"drugClass": "Antihistamine (H1 receptor antagonist)",
+"description": "Used for management of allergic reactions, pruritus, and as an adjunct in anaphylaxis.",
+"reaction": "Sedation, dry mouth, GI upset, paradoxical excitement (especially in cats).",
+"doseRate": {
+"dog": 0.5,
+"cat": 2,
+"horse": 0.5,
+"cattle": 0.5,
+"sheep": 0.5,
+"goat": 0.5,
+"poultry": null,
+"rabbit": 1
+},
+"administrationRoute": "Oral, IM",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+"cattle": { "meat": "1 day", "milk": "24 hours" },
+"sheep": { "meat": "1 day", "milk": "24 hours" },
+"goat": { "meat": "1 day", "milk": "24 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Use when clinically justified; observe withdrawal periods.",
+"ageRestrictions": "Use cautiously in neonates and geriatric animals due to sedation.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Cimetidine": {
+"drugClass": "H2 receptor antagonist",
+"description": "Reduces gastric acid secretion; used for gastritis and ulcers.",
+"reaction": "Rare: vomiting, diarrhea, drug interactions.",
+"doseRate": {
+"dog": 5,
+"cat": 5,
+"horse": 6.6,
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": 5
+},
+"administrationRoute": "Oral, IV",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+"cattle": { "meat": null, "milk": null },
+"sheep": { "meat": null, "milk": null },
+"goat": { "meat": null, "milk": null },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Not commonly used in food animals.",
+"ageRestrictions": "Generally safe across age groups.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Ciprofloxacin": {
+"drugClass": "Fluoroquinolone antibiotic",
+"description": "Broad-spectrum antibiotic; limited oral bioavailability in dogs.",
+"reaction": "GI upset, cartilage damage in juveniles, seizures (rare).",
+"doseRate": {
+"dog": 10,
+"cat": 5,
+"horse": null,
+"cattle": "Restricted use",
+"sheep": "Restricted use",
+"goat": "Restricted use",
+"poultry": "Prohibited",
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral",
+"routeType": ["oral"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "30 days", "milk": "72 hours" },
+"sheep": { "meat": "30 days", "milk": "72 hours" },
+"goat": { "meat": "30 days", "milk": "72 hours" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Critically important antimicrobial; restricted use.",
+"ageRestrictions": "Avoid in growing animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Clindamycin": {
+"drugClass": "Lincosamide antibiotic",
+"description": "Anaerobic infections; protozoal infections such as toxoplasmosis.",
+"reaction": "GI upset, esophagitis in cats.",
+"doseRate": {
+"dog": 11,
+"cat": 10,
+"horse": "Contraindicated",
+"cattle": "Contraindicated",
+"sheep": "Contraindicated",
+"goat": "Contraindicated",
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral, IM",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+"sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+"goat": { "meat": "Prohibited", "milk": "Prohibited" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Fatal colitis risk in herbivores.",
+"ageRestrictions": "Give with water in cats to avoid esophageal injury.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Closantel": {
+"drugClass": "Anthelmintic (Salicylanilide)",
+"description": "Used in ruminants for the control of liver flukes (Fasciola spp.) and blood-sucking nematodes such as Haemonchus.",
+"reaction": "Ataxia, blindness, anorexia, neurological signs at overdose.",
+"doseRate": {
+"dog": "Contraindicated",
+"cat": "Contraindicated",
+"horse": "Contraindicated",
+"cattle": 10,
+"sheep": 10,
+"goat": 10,
+"poultry": "Contraindicated",
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral, SC",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "28 days", "milk": "Not permitted" },
+"sheep": { "meat": "21 days", "milk": "Not permitted" },
+"goat": { "meat": "28 days", "milk": "Not permitted" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Approved only for ruminants; milk withdrawal applies or milk use prohibited depending on formulation.",
+"ageRestrictions": "Avoid in young or debilitated animals; dose accurately by body weight.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Dexamethasone": {
+"drugClass": "Corticosteroid (glucocorticoid)",
+"description": "Potent anti-inflammatory, anti-allergic, and immunosuppressive agent.",
+"reaction": "PU/PD, GI ulceration, immunosuppression, delayed wound healing.",
+"doseRate": {
+"dog": 0.1,
+"cat": 0.1,
+"horse": 0.04,
+"cattle": 0.04,
+"sheep": 0.04,
+"goat": 0.04,
+"poultry": null,
+"rabbit": 0.1
+},
+"administrationRoute": "IV, IM, Oral",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "caution",
+"withdrawalPeriod": {
+"cattle": { "meat": "7 days", "milk": "72 hours" },
+"sheep": { "meat": "7 days", "milk": "72 hours" },
+"goat": { "meat": "7 days", "milk": "72 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Avoid repeated use in food animals.",
+"ageRestrictions": "Use cautiously in young and immunocompromised animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Diazepam": {
+"drugClass": "Benzodiazepine",
+"description": "Used for seizure control, muscle relaxation, and anxiolysis.",
+"reaction": "Sedation, ataxia, paradoxical excitement, hepatotoxicity (cats, oral).",
+"doseRate": {
+"dog": 0.5,
+"cat": 0.5,
+"horse": 0.2,
+"cattle": 0.5,
+"sheep": 0.5,
+"goat": 0.5,
+"poultry": null,
+"rabbit": 1
+},
+"administrationRoute": "IV, Oral, Rectal",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+"cattle": { "meat": "7 days", "milk": "72 hours" },
+"sheep": { "meat": "7 days", "milk": "72 hours" },
+"goat": { "meat": "7 days", "milk": "72 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Use only when clinically justified.",
+"ageRestrictions": "Avoid long-term oral use in cats.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Diclofenac": {
+"drugClass": "NSAID",
+"description": "Topical NSAID mainly used in horses for musculoskeletal pain.",
+"reaction": "GI ulceration, renal toxicity.",
+"doseRate": {
+"dog": "Contraindicated",
+"cat": "Contraindicated",
+"horse": 0.01,
+"cattle": "Prohibited",
+"sheep": "Prohibited",
+"goat": "Prohibited",
+"poultry": "Prohibited",
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Topical",
+"routeType": ["topical"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+"sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+"goat": { "meat": "Prohibited", "milk": "Prohibited" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Banned in food-producing animals.",
+"ageRestrictions": "Avoid in geriatric animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Diminazene Aceturate": {
+"drugClass": "Antiprotozoal",
+"description": "Used for treatment of trypanosomiasis and babesiosis.",
+"reaction": "Injection site pain, hypotension, neurotoxicity at overdose.",
+"doseRate": {
+"dog": 3.5,
+"cat": 3.5,
+"horse": 3.5,
+"cattle": 3.5,
+"sheep": 3.5,
+"goat": 3.5,
+"poultry": null,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "IM, SC",
+"routeType": ["injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "21 days", "milk": "7 days" },
+"sheep": { "meat": "21 days", "milk": "7 days" },
+"goat": { "meat": "21 days", "milk": "7 days" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Observe withdrawal strictly.",
+"ageRestrictions": "Avoid overdose; narrow safety margin.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Doxycycline": {
+"drugClass": "Tetracycline antibiotic",
+"description": "Broad-spectrum antibiotic effective against rickettsial and respiratory infections.",
+"reaction": "GI upset, esophagitis in cats, photosensitivity.",
+"doseRate": {
+"dog": 10,
+"cat": 5,
+"horse": 10,
+"cattle": 10,
+"sheep": 10,
+"goat": 10,
+"poultry": 10,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral",
+"routeType": ["oral"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "28 days", "milk": "7 days" },
+"sheep": { "meat": "28 days", "milk": "7 days" },
+"goat": { "meat": "28 days", "milk": "7 days" },
+"poultry": { "meat": "7 days", "eggs": "7 days" }
+},
+"foodAnimalRestriction": "Avoid misuse due to resistance concerns.",
+"ageRestrictions": "Avoid in young animals (teeth discoloration).",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Enrofloxacin": {
+"drugClass": "Fluoroquinolone antibiotic",
+"description": "Broad-spectrum antibiotic effective against gram-negative and some gram-positive bacteria.",
+"reaction": "GI upset, cartilage damage in juveniles, CNS effects; retinal toxicity in cats at high doses.",
+"doseRate": {
+"dog": 5,
+"cat": 5,
+"horse": 7.5,
+"cattle": "Restricted use",
+"sheep": "Restricted use",
+"goat": "Restricted use",
+"poultry": "Prohibited",
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral, IM, IV",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "28 days", "milk": "72 hours" },
+"sheep": { "meat": "28 days", "milk": "72 hours" },
+"goat": { "meat": "28 days", "milk": "72 hours" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Critically important antimicrobial; restricted use only.",
+"ageRestrictions": "Avoid in growing animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Epinephrine": {
+"drugClass": "Alpha- and beta-adrenergic agonist",
+"description": "Emergency drug for anaphylaxis, cardiac arrest, and severe bronchospasm.",
+"reaction": "Tachycardia, hypertension, arrhythmias, anxiety.",
+"doseRate": {
+"dog": 0.01,
+"cat": 0.01,
+"horse": 0.01,
+"cattle": 0.01,
+"sheep": 0.01,
+"goat": 0.01,
+"poultry": null,
+"rabbit": 0.01
+},
+"administrationRoute": "IM, IV, SC",
+"routeType": ["injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+"cattle": { "meat": "0 days", "milk": "0 hours" },
+"sheep": { "meat": "0 days", "milk": "0 hours" },
+"goat": { "meat": "0 days", "milk": "0 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "No withdrawal when used in emergencies.",
+"ageRestrictions": "No age restrictions in emergencies.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Erythromycin": {
+"drugClass": "Macrolide antibiotic",
+"description": "Used for susceptible bacterial infections and GI motility effects.",
+"reaction": "GI upset, diarrhea, colitis in adult horses.",
+"doseRate": {
+"dog": 5,
+"cat": 5,
+"horse": "Contraindicated (adults)",
+"cattle": "Restricted use",
+"sheep": "Restricted use",
+"goat": "Restricted use",
+"poultry": 20,
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral, IV",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "14 days", "milk": "72 hours" },
+"sheep": { "meat": "14 days", "milk": "72 hours" },
+"goat": { "meat": "14 days", "milk": "72 hours" },
+"poultry": { "meat": "5 days", "eggs": "5 days" }
+},
+"foodAnimalRestriction": "Use cautiously; risk of colitis in horses.",
+"ageRestrictions": "Avoid in adult horses; safer in foals when indicated.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Famotidine": {
+"drugClass": "H2 receptor antagonist",
+"description": "Reduces gastric acid secretion; used for gastritis and ulcer prevention.",
+"reaction": "Rare: bradycardia, GI upset.",
+"doseRate": {
+"dog": 1,
+"cat": 1,
+"horse": 1,
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": 1
+},
+"administrationRoute": "Oral, IV",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+"cattle": { "meat": null, "milk": null },
+"sheep": { "meat": null, "milk": null },
+"goat": { "meat": null, "milk": null },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Not commonly used in food animals.",
+"ageRestrictions": "Generally safe across age groups.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Furosemide": {
+"drugClass": "Loop diuretic",
+"description": "Used to treat pulmonary edema, congestive heart failure, and fluid overload.",
+"reaction": "Dehydration, electrolyte imbalance, ototoxicity (high doses).",
+"doseRate": {
+"dog": 2,
+"cat": 1,
+"horse": 1,
+"cattle": 1.5,
+"sheep": 1.5,
+"goat": 1.5,
+"poultry": null,
+"rabbit": 2
+},
+"administrationRoute": "Oral, IV, IM",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+"cattle": { "meat": "2 days", "milk": "24 hours" },
+"sheep": { "meat": "2 days", "milk": "24 hours" },
+"goat": { "meat": "2 days", "milk": "24 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Observe withdrawal periods.",
+"ageRestrictions": "Use cautiously in dehydrated animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Gabapentin": {
+"drugClass": "Anticonvulsant / Neuropathic analgesic",
+"description": "Used for neuropathic pain, chronic pain, anxiety, and adjunct seizure control.",
+"reaction": "Sedation, ataxia, lethargy.",
+"doseRate": {
+"dog": 10,
+"cat": 5,
+"horse": "Limited data",
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": 10
+},
+"administrationRoute": "Oral",
+"routeType": ["oral"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+"cattle": { "meat": null, "milk": null },
+"sheep": { "meat": null, "milk": null },
+"goat": { "meat": null, "milk": null },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Not approved for food animals.",
+"ageRestrictions": "Reduce dose in renal impairment.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Gentamicin": {
+"drugClass": "Aminoglycoside antibiotic",
+"description": "Effective against gram-negative bacterial infections.",
+"reaction": "Nephrotoxicity, ototoxicity, neuromuscular blockade.",
+"doseRate": {
+"dog": 5,
+"cat": 2.5,
+"horse": 6.6,
+"cattle": 4,
+"sheep": 4,
+"goat": 4,
+"poultry": "Restricted",
+"rabbit": "Contraindicated"
+},
+"administrationRoute": "IV, IM",
+"routeType": ["injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+"cattle": { "meat": "18 months", "milk": "Prohibited" },
+"sheep": { "meat": "18 months", "milk": "Prohibited" },
+"goat": { "meat": "18 months", "milk": "Prohibited" },
+"poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Extremely long withdrawal; avoid routine use.",
+"ageRestrictions": "Avoid in neonates and dehydrated animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Glucose (Dextrose)": {
+"drugClass": "Carbohydrate / Emergency metabolic agent",
+"description": "Treatment of hypoglycemia and energy supplementation.",
+"reaction": "Hyperglycemia, phlebitis if given rapidly.",
+"doseRate": {
+"dog": "0.5–1 g/kg IV",
+"cat": "0.5–1 g/kg IV",
+"horse": "0.5–1 g/kg IV",
+"cattle": "0.5–1 g/kg IV",
+"sheep": "0.5–1 g/kg IV",
+"goat": "0.5–1 g/kg IV",
+"poultry": null,
+"rabbit": "0.5–1 g/kg IV"
+},
+"administrationRoute": "IV",
+"routeType": ["injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+"cattle": { "meat": "0 days", "milk": "0 hours" },
+"sheep": { "meat": "0 days", "milk": "0 hours" },
+"goat": { "meat": "0 days", "milk": "0 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "No withdrawal when used appropriately.",
+"ageRestrictions": "Safe in neonates.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Hydrocortisone": {
+"drugClass": "Corticosteroid (short-acting)",
+"description": "Used for shock, allergic reactions, and adrenal insufficiency.",
+"reaction": "Immunosuppression, GI ulceration with prolonged use.",
+"doseRate": {
+"dog": 2,
+"cat": 2,
+"horse": 1,
+"cattle": 1,
+"sheep": 1,
+"goat": 1,
+"poultry": null,
+"rabbit": 2
+},
+"administrationRoute": "IV, IM, Oral",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "caution",
+"withdrawalPeriod": {
+"cattle": { "meat": "3 days", "milk": "24 hours" },
+"sheep": { "meat": "3 days", "milk": "24 hours" },
+"goat": { "meat": "3 days", "milk": "24 hours" },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Short-term use only.",
+"ageRestrictions": "Use cautiously in young animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Hydroxyzine": {
+"drugClass": "Antihistamine (H1 receptor antagonist)",
+"description": "Used for allergic conditions, pruritus, and mild sedation.",
+"reaction": "Sedation, dry mouth, paradoxical excitement.",
+"doseRate": {
+"dog": 2.2,
+"cat": 2,
+"horse": 1,
+"cattle": null,
+"sheep": null,
+"goat": null,
+"poultry": null,
+"rabbit": 2
+},
+"administrationRoute": "Oral",
+"routeType": ["oral"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+"cattle": { "meat": null, "milk": null },
+"sheep": { "meat": null, "milk": null },
+"goat": { "meat": null, "milk": null },
+"poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Not approved for food animals.",
+"ageRestrictions": "Use cautiously in geriatric animals.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Imidocarb Dipropionate": {
+"drugClass": "Antiprotozoal",
+"description": "Used for treatment and prevention of babesiosis and other tick-borne diseases.",
+"reaction": "Pain at injection site, salivation, vomiting, cholinergic signs.",
+"doseRate": {
+  "dog": 6,
+  "cat": 3,
+  "horse": null,
+  "cattle": 3,
+  "sheep": 3,
+  "goat": 3,
+  "poultry": null,
+  "rabbit": "Contraindicated"
+},
+"administrationRoute": "IM, SC",
+"routeType": ["injection"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+  "cattle": { "meat": "213 days", "milk": "Prohibited" },
+  "sheep": { "meat": "213 days", "milk": "Prohibited" },
+  "goat": { "meat": "213 days", "milk": "Prohibited" },
+  "poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Very long withdrawal; avoid unless absolutely necessary.",
+"ageRestrictions": "Use cautiously; pre-treat with atropine.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Insulin (Glargine)": {
+"drugClass": "Antidiabetic hormone",
+"description": "Long-acting insulin used for management of diabetes mellitus.",
+"reaction": "Hypoglycemia, weakness, seizures if overdosed.",
+"doseRate": {
+  "dog": 0.25,
+  "cat": 0.25,
+  "horse": null,
+  "cattle": null,
+  "sheep": null,
+  "goat": null,
+  "poultry": null,
+  "rabbit": 0.25
+},
+"administrationRoute": "SC",
+"routeType": ["injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+  "cattle": { "meat": null, "milk": null },
+  "sheep": { "meat": null, "milk": null },
+  "goat": { "meat": null, "milk": null },
+  "poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Not used in food animals.",
+"ageRestrictions": "Safe with monitoring.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Ivermectin": {
+"drugClass": "Antiparasitic (macrocyclic lactone)",
+"description": "Broad-spectrum antiparasitic for nematodes and ectoparasites.",
+"reaction": "Neurotoxicity in MDR1 breeds, ataxia, salivation.",
+"doseRate": {
+  "dog": 0.2,
+  "cat": 0.1,
+  "horse": 0.2,
+  "cattle": 0.2,
+  "sheep": 0.2,
+  "goat": 0.2,
+  "poultry": "Restricted",
+  "rabbit": 0.2
+},
+"administrationRoute": "Oral, SC",
+"routeType": ["oral", "injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+  "cattle": { "meat": "35 days", "milk": "Not permitted" },
+  "sheep": { "meat": "14 days", "milk": "Not permitted" },
+  "goat": { "meat": "14 days", "milk": "Not permitted" },
+  "poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Observe withdrawal strictly; resistance risk.",
+"ageRestrictions": "Avoid in MDR1 breeds.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Ketamine": {
+"drugClass": "Dissociative anesthetic",
+"description": "Used for anesthesia induction and restraint, often in combination protocols.",
+"reaction": "Tachycardia, salivation, muscle rigidity, hallucinations.",
+"doseRate": {
+  "dog": 5,
+  "cat": 10,
+  "horse": 2.2,
+  "cattle": 2,
+  "sheep": 2,
+  "goat": 2,
+  "poultry": null,
+  "rabbit": 15
+},
+"administrationRoute": "IM, IV",
+"routeType": ["injection"],
+"rabbitSafety": "safe",
+"withdrawalPeriod": {
+  "cattle": { "meat": "7 days", "milk": "72 hours" },
+  "sheep": { "meat": "7 days", "milk": "72 hours" },
+  "goat": { "meat": "7 days", "milk": "72 hours" },
+  "poultry": { "meat": null, "eggs": null }
+},
+"foodAnimalRestriction": "Use under veterinary supervision only.",
+"ageRestrictions": "Use cautiously in geriatric or cardiac patients.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Ketoconazole": {
+"drugClass": "Azole antifungal",
+"description": "Used for treatment of fungal infections and endocrine modulation.",
+"reaction": "Hepatotoxicity, vomiting, anorexia.",
+"doseRate": {
+  "dog": 10,
+  "cat": 5,
+  "horse": "Not recommended",
+  "cattle": "Restricted",
+  "sheep": "Restricted",
+  "goat": "Restricted",
+  "poultry": "Prohibited",
+  "rabbit": "Contraindicated"
+},
+"administrationRoute": "Oral",
+"routeType": ["oral"],
+"rabbitSafety": "contraindicated",
+"withdrawalPeriod": {
+  "cattle": { "meat": "14 days", "milk": "7 days" },
+  "sheep": { "meat": "14 days", "milk": "7 days" },
+  "goat": { "meat": "14 days", "milk": "7 days" },
+  "poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+},
+"foodAnimalRestriction": "Avoid routine use in food animals.",
+"ageRestrictions": "Monitor liver enzymes.",
+"reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Levamisole": {
+  "drugClass": "Anthelmintic / Immunomodulator",
+  "description": "Used primarily in ruminants for control of gastrointestinal nematodes.",
+  "reaction": "Salivation, tremors, ataxia, respiratory distress at overdose.",
+  "doseRate": {
+    "dog": "Contraindicated",
+    "cat": "Contraindicated",
+    "horse": "Contraindicated",
+    "cattle": 7.5,
+    "sheep": 7.5,
+    "goat": 7.5,
+    "poultry": 30,
+    "rabbit": "Contraindicated"
+  },
+  "administrationRoute": "Oral, SC",
+  "routeType": ["oral", "injection"],
+  "rabbitSafety": "contraindicated",
+  "withdrawalPeriod": {
+    "cattle": { "meat": "7 days", "milk": "24 hours" },
+    "sheep": { "meat": "7 days", "milk": "24 hours" },
+    "goat": { "meat": "7 days", "milk": "24 hours" },
+    "poultry": { "meat": "2 days", "eggs": "2 days" }
+  },
+  "foodAnimalRestriction": "Approved for ruminants and poultry; dose accurately.",
+  "ageRestrictions": "Avoid in debilitated animals.",
+  "reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Lidocaine": {
+  "drugClass": "Local anesthetic / Antiarrhythmic",
+  "description": "Used for local anesthesia, nerve blocks, and ventricular arrhythmias.",
+  "reaction": "CNS toxicity, seizures, cardiac depression at high doses.",
+  "doseRate": {
+    "dog": 2,
+    "cat": 0.5,
+    "horse": 1.3,
+    "cattle": 1,
+    "sheep": 1,
+    "goat": 1,
+    "poultry": null,
+    "rabbit": 2
+  },
+  "administrationRoute": "IV, local infiltration",
+  "routeType": ["injection"],
+  "rabbitSafety": "safe",
+  "withdrawalPeriod": {
+    "cattle": { "meat": "1 day", "milk": "24 hours" },
+    "sheep": { "meat": "1 day", "milk": "24 hours" },
+    "goat": { "meat": "1 day", "milk": "24 hours" },
+    "poultry": { "meat": null, "eggs": null }
+  },
+  "foodAnimalRestriction": "Observe withdrawal; avoid overdose.",
+  "ageRestrictions": "Reduce dose in cats.",
+  "reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+"Lorazepam": {
+  "drugClass": "Benzodiazepine",
+  "description": "Used for seizure control, anxiolysis, and sedation.",
+  "reaction": "Sedation, ataxia, paradoxical excitement.",
+  "doseRate": {
+    "dog": 0.05,
+    "cat": 0.05,
+    "horse": null,
+    "cattle": null,
+    "sheep": null,
+    "goat": null,
+    "poultry": null,
+    "rabbit": 0.05
+  },
+  "administrationRoute": "IV, Oral",
+  "routeType": ["oral", "injection"],
+  "rabbitSafety": "safe",
+  "withdrawalPeriod": {
+    "cattle": { "meat": null, "milk": null },
+    "sheep": { "meat": null, "milk": null },
+    "goat": { "meat": null, "milk": null },
+    "poultry": { "meat": null, "eggs": null }
+  },
+  "foodAnimalRestriction": "Not approved for food animals.",
+  "ageRestrictions": "Use cautiously in neonates.",
+  "reference": "Plumb’s Veterinary Drug Handbook"
+},
+
+  "Maropitant": {
+    "drugClass": "Antiemetic (NK1 receptor antagonist)",
+    "description": "Used for prevention and treatment of vomiting and motion sickness.",
+    "reaction": "Pain on injection, lethargy, diarrhea.",
+    "doseRate": {
+      "dog": 1,
+      "cat": 1,
+      "horse": null,
+      "cattle": null,
+      "sheep": null,
+      "goat": null,
+      "poultry": null,
+      "rabbit": 1
+    },
+    "administrationRoute": "Oral, SC",
+    "routeType": ["oral", "injection"],
+    "rabbitSafety": "safe",
+    "withdrawalPeriod": {
+      "cattle": { "meat": null, "milk": null },
+      "sheep": { "meat": null, "milk": null },
+      "goat": { "meat": null, "milk": null },
+      "poultry": { "meat": null, "eggs": null }
+    },
+    "foodAnimalRestriction": "Not approved for food animals.",
+    "ageRestrictions": "Approved from 8 weeks of age.",
+    "reference": "Plumb’s Veterinary Drug Handbook"
+  },
+
+  "Meloxicam": {
+    "drugClass": "NSAID (COX-2 preferential)",
+    "description": "Used for pain, inflammation, and postoperative analgesia.",
+    "reaction": "GI ulceration, renal toxicity, vomiting.",
+    "doseRate": {
+      "dog": 0.2,
+      "cat": 0.1,
+      "horse": 0.6,
+      "cattle": 0.5,
+      "sheep": 0.5,
+      "goat": 0.5,
+      "poultry": null,
+      "rabbit": 0.3
+    },
+    "administrationRoute": "Oral, SC",
+    "routeType": ["oral", "injection"],
+    "rabbitSafety": "safe",
+    "withdrawalPeriod": {
+      "cattle": { "meat": "15 days", "milk": "5 days" },
+      "sheep": { "meat": "11 days", "milk": "5 days" },
+      "goat": { "meat": "15 days", "milk": "5 days" },
+      "poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+    },
+    "foodAnimalRestriction": "Observe withdrawal strictly.",
+    "ageRestrictions": "Avoid in dehydrated or renal patients.",
+    "reference": "Plumb’s Veterinary Drug Handbook"
+  },
+
+  "Metoclopramide": {
+    "drugClass": "Prokinetic / Antiemetic",
+    "description": "Used to enhance gastric emptying and control nausea.",
+    "reaction": "Sedation, restlessness, extrapyramidal signs.",
+    "doseRate": {
+      "dog": 0.2,
+      "cat": 0.3,
+      "horse": 0.25,
+      "cattle": null,
+      "sheep": null,
+      "goat": null,
+      "poultry": null,
+      "rabbit": 0.5
+    },
+    "administrationRoute": "Oral, IV, IM",
+    "routeType": ["oral", "injection"],
+    "rabbitSafety": "safe",
+    "withdrawalPeriod": {
+      "cattle": { "meat": null, "milk": null },
+      "sheep": { "meat": null, "milk": null },
+      "goat": { "meat": null, "milk": null },
+      "poultry": { "meat": null, "eggs": null }
+    },
+    "foodAnimalRestriction": "Not approved for food animals.",
+    "ageRestrictions": "Avoid if GI obstruction is suspected.",
+    "reference": "Plumb’s Veterinary Drug Handbook"
+  },
+
+  "Metronidazole": {
+    "drugClass": "Nitroimidazole antibiotic / Antiprotozoal",
+    "description": "Used for anaerobic bacterial and protozoal infections.",
+    "reaction": "Neurotoxicity, vomiting, anorexia.",
+    "doseRate": {
+      "dog": 25,
+      "cat": 15,
+      "horse": null,
+      "cattle": "Prohibited",
+      "sheep": "Prohibited",
+      "goat": "Prohibited",
+      "poultry": "Prohibited",
+      "rabbit": "Contraindicated"
+    },
+    "administrationRoute": "Oral, IV",
+    "routeType": ["oral", "injection"],
+    "rabbitSafety": "contraindicated",
+    "withdrawalPeriod": {
+      "cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+      "sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+      "goat": { "meat": "Prohibited", "milk": "Prohibited" },
+      "poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+    },
+    "foodAnimalRestriction": "Banned in food-producing animals.",
+    "ageRestrictions": "Avoid prolonged or high-dose therapy.",
+    "reference": "Plumb’s Veterinary Drug Handbook"
+  },
+
+  "Midazolam": {
+    "drugClass": "Benzodiazepine",
+    "description": "Used for sedation, anesthesia induction, and seizure control.",
+    "reaction": "Respiratory depression, ataxia.",
+    "doseRate": {
+      "dog": 0.2,
+      "cat": 0.2,
+      "horse": 0.05,
+      "cattle": 0.05,
+      "sheep": 0.05,
+      "goat": 0.05,
+      "poultry": null,
+      "rabbit": 0.5
+    },
+    "administrationRoute": "IV, IM, Intranasal",
+    "routeType": ["injection"],
+    "rabbitSafety": "safe",
+    "withdrawalPeriod": {
+      "cattle": { "meat": "7 days", "milk": "72 hours" },
+      "sheep": { "meat": "7 days", "milk": "72 hours" },
+      "goat": { "meat": "7 days", "milk": "72 hours" },
+      "poultry": { "meat": null, "eggs": null }
+    },
+    "foodAnimalRestriction": "Use only when necessary.",
+    "ageRestrictions": "Safe in neonates with dose adjustment.",
+    "reference": "Plumb’s Veterinary Drug Handbook"
+  },
+
+  "Morphine": {
+    "drugClass": "Opioid analgesic",
+    "description": "Used for severe pain and anesthesia protocols.",
+    "reaction": "Respiratory depression, vomiting, bradycardia.",
+    "doseRate": {
+      "dog": 0.5,
+      "cat": 0.1,
+      "horse": 0.1,
+      "cattle": 0.1,
+      "sheep": 0.1,
+      "goat": 0.1,
+      "poultry": null,
+      "rabbit": 1
+    },
+    "administrationRoute": "IV, IM, SC",
+    "routeType": ["injection"],
+    "rabbitSafety": "safe",
+    "withdrawalPeriod": {
+      "cattle": { "meat": "7 days", "milk": "72 hours" },
+      "sheep": { "meat": "7 days", "milk": "72 hours" },
+      "goat": { "meat": "7 days", "milk": "72 hours" },
+      "poultry": { "meat": null, "eggs": null }
+    },
+    "foodAnimalRestriction": "Controlled drug; veterinary supervision required.",
+    "ageRestrictions": "Reduce dose in neonates and geriatrics.",
+    "reference": "Plumb’s Veterinary Drug Handbook"
+  },         
+  
+    "Naloxone": {
+      "drugClass": "Opioid antagonist",
+      "description": "Reversal agent for opioid-induced respiratory and CNS depression.",
+      "reaction": "Acute pain reversal, excitement, tachycardia.",
+      "doseRate": {
+        "dog": 0.04,
+        "cat": 0.04,
+        "horse": 0.02,
+        "cattle": 0.02,
+        "sheep": 0.02,
+        "goat": 0.02,
+        "poultry": null,
+        "rabbit": 0.04
+      },
+      "administrationRoute": "IV, IM, SC",
+      "routeType": ["injection"],
+      "rabbitSafety": "safe",
+      "withdrawalPeriod": {
+        "cattle": { "meat": "0 days", "milk": "0 hours" },
+        "sheep": { "meat": "0 days", "milk": "0 hours" },
+        "goat": { "meat": "0 days", "milk": "0 hours" },
+        "poultry": { "meat": null, "eggs": null }
+      },
+      "foodAnimalRestriction": "Emergency use only.",
+      "ageRestrictions": "Safe across age groups.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+  
+    "Neomycin": {
+      "drugClass": "Aminoglycoside antibiotic",
+      "description": "Used orally or topically for GI and skin infections.",
+      "reaction": "Nephrotoxicity, ototoxicity if systemically absorbed.",
+      "doseRate": {
+        "dog": 10,
+        "cat": 10,
+        "horse": null,
+        "cattle": 10,
+        "sheep": 10,
+        "goat": 10,
+        "poultry": 20,
+        "rabbit": "Contraindicated"
+      },
+      "administrationRoute": "Oral, Topical",
+      "routeType": ["oral"],
+      "rabbitSafety": "contraindicated",
+      "withdrawalPeriod": {
+        "cattle": { "meat": "30 days", "milk": "Prohibited" },
+        "sheep": { "meat": "30 days", "milk": "Prohibited" },
+        "goat": { "meat": "30 days", "milk": "Prohibited" },
+        "poultry": { "meat": "7 days", "eggs": "7 days" }
+      },
+      "foodAnimalRestriction": "Avoid systemic absorption; long withdrawal.",
+      "ageRestrictions": "Avoid prolonged use.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+  
+    "Omeprazole": {
+      "drugClass": "Proton pump inhibitor",
+      "description": "Used for treatment of gastric and duodenal ulcers.",
+      "reaction": "Diarrhea, constipation, altered drug absorption.",
+      "doseRate": {
+        "dog": 1,
+        "cat": 1,
+        "horse": 4,
+        "cattle": null,
+        "sheep": null,
+        "goat": null,
+        "poultry": null,
+        "rabbit": 1
+      },
+      "administrationRoute": "Oral",
+      "routeType": ["oral"],
+      "rabbitSafety": "safe",
+      "withdrawalPeriod": {
+        "cattle": { "meat": null, "milk": null },
+        "sheep": { "meat": null, "milk": null },
+        "goat": { "meat": null, "milk": null },
+        "poultry": { "meat": null, "eggs": null }
+      },
+      "foodAnimalRestriction": "Not approved for food animals.",
+      "ageRestrictions": "Generally safe.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+
+    "Ondansetron": {
+      "drugClass": "Antiemetic (5-HT3 antagonist)",
+      "description": "Used for refractory vomiting, chemotherapy-induced nausea, and severe gastroenteritis.",
+      "reaction": "Constipation, headache, transient sedation.",
+      "doseRate": {
+        "dog": 0.5,
+        "cat": 0.5,
+        "horse": null,
+        "cattle": null,
+        "sheep": null,
+        "goat": null,
+        "poultry": null,
+        "rabbit": 0.5
+      },
+      "administrationRoute": "Oral, IV",
+      "routeType": ["oral", "injection"],
+      "rabbitSafety": "safe",
+      "withdrawalPeriod": {
+        "cattle": { "meat": null, "milk": null },
+        "sheep": { "meat": null, "milk": null },
+        "goat": { "meat": null, "milk": null },
+        "poultry": { "meat": null, "eggs": null }
+      },
+      "foodAnimalRestriction": "Not approved for food animals.",
+      "ageRestrictions": "Safe when dosed appropriately.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+  
+    "Oxytetracycline": {
+      "drugClass": "Tetracycline antibiotic",
+      "description": "Broad-spectrum antibiotic for respiratory, systemic, and tick-borne infections.",
+      "reaction": "GI upset, nephrotoxicity, injection site reactions.",
+      "doseRate": {
+        "dog": 10,
+        "cat": 10,
+        "horse": 10,
+        "cattle": 10,
+        "sheep": 10,
+        "goat": 10,
+        "poultry": 25,
+        "rabbit": "Contraindicated"
+      },
+      "administrationRoute": "IM, IV, Oral",
+      "routeType": ["oral", "injection"],
+      "rabbitSafety": "contraindicated",
+      "withdrawalPeriod": {
+        "cattle": { "meat": "28 days", "milk": "7 days" },
+        "sheep": { "meat": "28 days", "milk": "7 days" },
+        "goat": { "meat": "28 days", "milk": "7 days" },
+        "poultry": { "meat": "7 days", "eggs": "7 days" }
+      },
+      "foodAnimalRestriction": "Observe withdrawal strictly.",
+      "ageRestrictions": "Avoid in young animals (teeth staining).",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+  
+    "Oxytocin": {
+      "drugClass": "Uterotonic hormone",
+      "description": "Used to induce uterine contraction and milk let-down.",
+      "reaction": "Uterine rupture if misused, hypotension.",
+      "doseRate": {
+        "dog": 0.5,
+        "cat": 0.5,
+        "horse": 10,
+        "cattle": 10,
+        "sheep": 10,
+        "goat": 10,
+        "poultry": null,
+        "rabbit": 1
+      },
+      "administrationRoute": "IM, IV",
+      "routeType": ["injection"],
+      "rabbitSafety": "safe",
+      "withdrawalPeriod": {
+        "cattle": { "meat": "0 days", "milk": "0 hours" },
+        "sheep": { "meat": "0 days", "milk": "0 hours" },
+        "goat": { "meat": "0 days", "milk": "0 hours" },
+        "poultry": { "meat": null, "eggs": null }
+      },
+      "foodAnimalRestriction": "Ensure no dystocia before use.",
+      "ageRestrictions": "Use only in mature animals.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+
+    "Paracetamol": {
+      "drugClass": "Analgesic / Antipyretic",
+      "description": "Used cautiously for pain and fever in dogs; extremely toxic to cats.",
+      "reaction": "Hepatotoxicity, methemoglobinemia; fatal in cats.",
+      "doseRate": {
+        "dog": 10,
+        "cat": "Contraindicated",
+        "horse": null,
+        "cattle": null,
+        "sheep": null,
+        "goat": null,
+        "poultry": null,
+        "rabbit": "Contraindicated"
+      },
+      "administrationRoute": "Oral",
+      "routeType": ["oral"],
+      "rabbitSafety": "contraindicated",
+      "withdrawalPeriod": {
+        "cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+        "sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+        "goat": { "meat": "Prohibited", "milk": "Prohibited" },
+        "poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+      },
+      "foodAnimalRestriction": "Not permitted in food-producing animals.",
+      "ageRestrictions": "Avoid repeated dosing; never use in cats.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+  
+    "Penicillin": {
+      "drugClass": "Beta-lactam antibiotic",
+      "description": "Effective against gram-positive and some anaerobic bacteria.",
+      "reaction": "Allergic reactions, neurotoxicity at overdose.",
+      "doseRate": {
+        "dog": 20,
+        "cat": 20,
+        "horse": 22,
+        "cattle": 20,
+        "sheep": 20,
+        "goat": 20,
+        "poultry": 30,
+        "rabbit": "Contraindicated"
+      },
+      "administrationRoute": "IM, SC",
+      "routeType": ["injection"],
+      "rabbitSafety": "contraindicated",
+      "withdrawalPeriod": {
+        "cattle": { "meat": "10 days", "milk": "72 hours" },
+        "sheep": { "meat": "10 days", "milk": "72 hours" },
+        "goat": { "meat": "10 days", "milk": "72 hours" },
+        "poultry": { "meat": "7 days", "eggs": "7 days" }
+      },
+      "foodAnimalRestriction": "Observe withdrawal; avoid IV in small animals.",
+      "ageRestrictions": "Safe when dosed correctly.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+  
+    "Phenobarbital": {
+      "drugClass": "Barbiturate anticonvulsant",
+      "description": "First-line drug for chronic seizure management.",
+      "reaction": "Sedation, PU/PD, hepatotoxicity.",
+      "doseRate": {
+        "dog": 2.5,
+        "cat": 2.5,
+        "horse": null,
+        "cattle": null,
+        "sheep": null,
+        "goat": null,
+        "poultry": null,
+        "rabbit": 2
+      },
+      "administrationRoute": "Oral, IV",
+      "routeType": ["oral", "injection"],
+      "rabbitSafety": "safe",
+      "withdrawalPeriod": {
+        "cattle": { "meat": null, "milk": null },
+        "sheep": { "meat": null, "milk": null },
+        "goat": { "meat": null, "milk": null },
+        "poultry": { "meat": null, "eggs": null }
+      },
+      "foodAnimalRestriction": "Not approved for food animals.",
+      "ageRestrictions": "Monitor liver enzymes long-term.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+
+    "Piperazine": {
+      "drugClass": "Anthelmintic",
+      "description": "Used for treatment of roundworms, especially in poultry and pigs.",
+      "reaction": "Ataxia, vomiting at overdose.",
+      "doseRate": {
+        "dog": 110,
+        "cat": 110,
+        "horse": null,
+        "cattle": null,
+        "sheep": null,
+        "goat": null,
+        "poultry": 100,
+        "rabbit": "Contraindicated"
+      },
+      "administrationRoute": "Oral",
+      "routeType": ["oral"],
+      "rabbitSafety": "contraindicated",
+      "withdrawalPeriod": {
+        "cattle": { "meat": null, "milk": null },
+        "sheep": { "meat": null, "milk": null },
+        "goat": { "meat": null, "milk": null },
+        "poultry": { "meat": "1 day", "eggs": "0 days" }
+      },
+      "foodAnimalRestriction": "Primarily approved for poultry.",
+      "ageRestrictions": "Safe when dosed accurately.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+  
+    "Praziquantel": {
+      "drugClass": "Anthelmintic (cestocidal)",
+      "description": "Effective against tapeworm infections.",
+      "reaction": "Mild GI upset, lethargy.",
+      "doseRate": {
+        "dog": 5,
+        "cat": 5,
+        "horse": null,
+        "cattle": null,
+        "sheep": null,
+        "goat": null,
+        "poultry": null,
+        "rabbit": 5
+      },
+      "administrationRoute": "Oral, Injection",
+      "routeType": ["oral", "injection"],
+      "rabbitSafety": "safe",
+      "withdrawalPeriod": {
+        "cattle": { "meat": null, "milk": null },
+        "sheep": { "meat": null, "milk": null },
+        "goat": { "meat": null, "milk": null },
+        "poultry": { "meat": null, "eggs": null }
+      },
+      "foodAnimalRestriction": "Not approved for food animals.",
+      "ageRestrictions": "Safe from 4 weeks of age.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },   
+    
+    "Prednisolone": {
+      "drugClass": "Corticosteroid (glucocorticoid)",
+      "description": "Used for inflammatory, allergic, autoimmune, and neoplastic conditions.",
+      "reaction": "PU/PD, immunosuppression, GI ulceration.",
+      "doseRate": {
+        "dog": 1,
+        "cat": 1,
+        "horse": 0.5,
+        "cattle": 0.5,
+        "sheep": 0.5,
+        "goat": 0.5,
+        "poultry": null,
+        "rabbit": 1
+      },
+      "administrationRoute": "Oral",
+      "routeType": ["oral"],
+      "rabbitSafety": "caution",
+      "withdrawalPeriod": {
+        "cattle": { "meat": "7 days", "milk": "72 hours" },
+        "sheep": { "meat": "7 days", "milk": "72 hours" },
+        "goat": { "meat": "7 days", "milk": "72 hours" },
+        "poultry": { "meat": null, "eggs": null }
+      },
+      "foodAnimalRestriction": "Avoid repeated use in food animals.",
+      "ageRestrictions": "Use cautiously in young animals.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+
+    "Promethazine": {
+      "drugClass": "Phenothiazine antihistamine / antiemetic",
+      "description": "Used for motion sickness, allergic reactions, and as a sedative adjunct.",
+      "reaction": "Sedation, hypotension, anticholinergic effects.",
+      "doseRate": {
+        "dog": 0.5,
+        "cat": 0.25,
+        "horse": 0.5,
+        "cattle": null,
+        "sheep": null,
+        "goat": null,
+        "poultry": null,
+        "rabbit": "Contraindicated"
+      },
+      "administrationRoute": "IM, Oral",
+      "routeType": ["oral", "injection"],
+      "rabbitSafety": "contraindicated",
+      "withdrawalPeriod": {
+        "cattle": { "meat": null, "milk": null },
+        "sheep": { "meat": null, "milk": null },
+        "goat": { "meat": null, "milk": null },
+        "poultry": { "meat": null, "eggs": null }
+      },
+      "foodAnimalRestriction": "Not approved for food-producing animals.",
+      "ageRestrictions": "Avoid in neonates and debilitated patients.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+    
+    "Propofol": {
+      "drugClass": "General anesthetic (IV hypnotic)",
+      "description": "Used for anesthesia induction and short procedures.",
+      "reaction": "Respiratory depression, apnea, hypotension.",
+      "doseRate": {
+        "dog": 6,
+        "cat": 6,
+        "horse": 2,
+        "cattle": 2,
+        "sheep": 2,
+        "goat": 2,
+        "poultry": null,
+        "rabbit": 8
+      },
+      "administrationRoute": "IV",
+      "routeType": ["injection"],
+      "rabbitSafety": "safe",
+      "withdrawalPeriod": {
+        "cattle": { "meat": "1 day", "milk": "24 hours" },
+        "sheep": { "meat": "1 day", "milk": "24 hours" },
+        "goat": { "meat": "1 day", "milk": "24 hours" },
+        "poultry": { "meat": null, "eggs": null }
+      },
+      "foodAnimalRestriction": "Use only under veterinary supervision.",
+      "ageRestrictions": "Use cautiously in hypovolemic patients.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+
+    "Pyrantel": {
+    "drugClass": "Anthelmintic (tetrahydropyrimidine)",
+    "description": "Used for treatment of roundworms and hookworms in small animals and horses.",
+    "reaction": "Vomiting, diarrhea, mild lethargy.",
+    "doseRate": {
+      "dog": 10,
+      "cat": 10,
+      "horse": 6.6,
+      "cattle": null,
+      "sheep": null,
+      "goat": null,
+      "poultry": null,
+      "rabbit": "Contraindicated"
+    },
+    "administrationRoute": "Oral",
+    "routeType": ["oral"],
+    "rabbitSafety": "contraindicated",
+    "withdrawalPeriod": {
+      "cattle": { "meat": null, "milk": null },
+      "sheep": { "meat": null, "milk": null },
+      "goat": { "meat": null, "milk": null },
+      "poultry": { "meat": null, "eggs": null }
+    },
+    "foodAnimalRestriction": "Primarily approved for dogs, cats, and horses.",
+    "ageRestrictions": "Safe for puppies and kittens from 2 weeks of age.",
+    "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+
+      "Ranitidine": {
+        "drugClass": "H2 receptor antagonist",
+        "description": "Reduces gastric acid secretion; used for gastritis and ulcer disease.",
+        "reaction": "Rare GI upset, bradycardia (IV).",
+        "doseRate": {
+          "dog": 2,
+          "cat": 2,
+          "horse": 1,
+          "cattle": null,
+          "sheep": null,
+          "goat": null,
+          "poultry": null,
+          "rabbit": 2
+        },
+        "administrationRoute": "Oral, IV",
+        "routeType": ["oral", "injection"],
+        "rabbitSafety": "safe",
+        "withdrawalPeriod": {
+          "cattle": { "meat": null, "milk": null },
+          "sheep": { "meat": null, "milk": null },
+          "goat": { "meat": null, "milk": null },
+          "poultry": { "meat": null, "eggs": null }
+        },
+        "foodAnimalRestriction": "Not commonly used in food animals.",
+        "ageRestrictions": "Generally safe.",
+        "reference": "Plumb’s Veterinary Drug Handbook"
+      },
+
+      "Sulfadimidine (Sulfamethazine)": {
+      "drugClass": "Sulfonamide antibiotic",
+      "description": "Broad-spectrum antimicrobial used in livestock and poultry for systemic bacterial infections.",
+      "reaction": "Crystalluria, hypersensitivity, GI upset, bone marrow suppression (rare).",
+      "doseRate": {
+        "dog": 50,
+        "cat": "Use with caution",
+        "horse": 50,
+        "cattle": 100,
+        "sheep": 100,
+        "goat": 100,
+        "poultry": 100,
+        "rabbit": "Contraindicated"
+      },
+      "administrationRoute": "Oral, IV",
+      "routeType": ["oral", "injection"],
+      "rabbitSafety": "contraindicated",
+      "withdrawalPeriod": {
+        "cattle": { "meat": "10 days", "milk": "72 hours" },
+        "sheep": { "meat": "10 days", "milk": "72 hours" },
+        "goat": { "meat": "10 days", "milk": "72 hours" },
+        "poultry": { "meat": "5 days", "eggs": "5 days" }
+      },
+      "foodAnimalRestriction": "Approved for food animals; observe withdrawal strictly.",
+      "ageRestrictions": "Ensure adequate hydration; avoid prolonged use.",
+      "reference": "Plumb’s Veterinary Drug Handbook"
+    },
+    
+      "Tramadol": {
+        "drugClass": "Opioid-like analgesic",
+        "description": "Used for moderate pain management, often as part of multimodal analgesia.",
+        "reaction": "Sedation, nausea, dysphoria.",
+        "doseRate": {
+          "dog": 5,
+          "cat": 2,
+          "horse": null,
+          "cattle": null,
+          "sheep": null,
+          "goat": null,
+          "poultry": null,
+          "rabbit": 5
+        },
+        "administrationRoute": "Oral",
+        "routeType": ["oral"],
+        "rabbitSafety": "safe",
+        "withdrawalPeriod": {
+          "cattle": { "meat": null, "milk": null },
+          "sheep": { "meat": null, "milk": null },
+          "goat": { "meat": null, "milk": null },
+          "poultry": { "meat": null, "eggs": null }
+        },
+        "foodAnimalRestriction": "Not approved for food animals.",
+        "ageRestrictions": "Use cautiously in seizure-prone patients.",
+        "reference": "Plumb’s Veterinary Drug Handbook"
+      },
+
+      "Trimethoprim-Sulfonamide": {
+        "drugClass": "Potentiated sulfonamide antibiotic",
+        "description": "Broad-spectrum antibiotic effective against gram-positive, gram-negative, and protozoal organisms.",
+        "reaction": "Keratoconjunctivitis sicca (dogs), hypersensitivity, GI upset.",
+        "doseRate": {
+          "dog": 15,
+          "cat": 15,
+          "horse": 30,
+          "cattle": 30,
+          "sheep": 30,
+          "goat": 30,
+          "poultry": 30,
+          "rabbit": "Contraindicated"
+        },
+        "administrationRoute": "Oral, IV",
+        "routeType": ["oral", "injection"],
+        "rabbitSafety": "contraindicated",
+        "withdrawalPeriod": {
+          "cattle": { "meat": "10 days", "milk": "72 hours" },
+          "sheep": { "meat": "10 days", "milk": "72 hours" },
+          "goat": { "meat": "10 days", "milk": "72 hours" },
+          "poultry": { "meat": "5 days", "eggs": "5 days" }
+        },
+        "foodAnimalRestriction": "Approved for food animals; monitor resistance.",
+        "ageRestrictions": "Avoid prolonged use; monitor tear production in dogs.",
+        "reference": "Plumb’s Veterinary Drug Handbook"
+      },
+    
+      "Tylosin": {
+        "drugClass": "Macrolide antibiotic",
+        "description": "Used for chronic colitis in dogs and respiratory/GI infections in livestock.",
+        "reaction": "Injection site pain, diarrhea.",
+        "doseRate": {
+          "dog": 10,
+          "cat": 10,
+          "horse": "Contraindicated",
+          "cattle": 10,
+          "sheep": 10,
+          "goat": 10,
+          "poultry": 25,
+          "rabbit": "Contraindicated"
+        },
+        "administrationRoute": "IM, Oral",
+        "routeType": ["oral", "injection"],
+        "rabbitSafety": "contraindicated",
+        "withdrawalPeriod": {
+          "cattle": { "meat": "21 days", "milk": "72 hours" },
+          "sheep": { "meat": "21 days", "milk": "72 hours" },
+          "goat": { "meat": "21 days", "milk": "72 hours" },
+          "poultry": { "meat": "5 days", "eggs": "5 days" }
+        },
+        "foodAnimalRestriction": "Avoid use in horses; observe withdrawal.",
+        "ageRestrictions": "Use cautiously in young animals.",
+        "reference": "Plumb’s Veterinary Drug Handbook"
+      },
+
+      "Vincristine": {
+        "drugClass": "Antineoplastic (Vinca alkaloid)",
+        "description": "Chemotherapeutic agent used for lymphoma, transmissible venereal tumor (TVT), IMHA, and thrombocytopenia.",
+        "reaction": "Myelosuppression, peripheral neuropathy, GI upset.",
+        "doseRate": {
+          "dog": 0.7,
+          "cat": 0.5,
+          "horse": null,
+          "cattle": "Prohibited",
+          "sheep": "Prohibited",
+          "goat": "Prohibited",
+          "poultry": "Prohibited",
+          "rabbit": "Contraindicated"
+        },
+        "administrationRoute": "IV (strictly)",
+        "routeType": ["injection"],
+        "rabbitSafety": "contraindicated",
+        "withdrawalPeriod": {
+          "cattle": { "meat": "Prohibited", "milk": "Prohibited" },
+          "sheep": { "meat": "Prohibited", "milk": "Prohibited" },
+          "goat": { "meat": "Prohibited", "milk": "Prohibited" },
+          "poultry": { "meat": "Prohibited", "eggs": "Prohibited" }
+        },
+        "foodAnimalRestriction": "Absolutely prohibited in food-producing animals.",
+        "ageRestrictions": "Use only under oncology protocols; fatal if given IM or SC.",
+        "reference": "Plumb’s Veterinary Drug Handbook"
+      },
+    
+      "Vitamin B Complex": {
+        "drugClass": "Vitamin supplement",
+        "description": "Supports metabolism, appetite, and neurologic function.",
+        "reaction": "Rare hypersensitivity reactions.",
+        "doseRate": {
+          "dog": "0.5–1 mL",
+          "cat": "0.5–1 mL",
+          "horse": "5–10 mL",
+          "cattle": "5–10 mL",
+          "sheep": "2–5 mL",
+          "goat": "2–5 mL",
+          "poultry": "In drinking water",
+          "rabbit": "0.5–1 mL"
+        },
+        "administrationRoute": "IM, SC, Oral",
+        "routeType": ["oral", "injection"],
+        "rabbitSafety": "safe",
+        "withdrawalPeriod": {
+          "cattle": { "meat": "0 days", "milk": "0 hours" },
+          "sheep": { "meat": "0 days", "milk": "0 hours" },
+          "goat": { "meat": "0 days", "milk": "0 hours" },
+          "poultry": { "meat": "0 days", "eggs": "0 days" }
+        },
+        "foodAnimalRestriction": "No withdrawal required.",
+        "ageRestrictions": "Safe across all ages.",
+        "reference": "Plumb’s Veterinary Drug Handbook"
+      },
+    
+      "Vitamin B12 (Cyanocobalamin)": {
+        "drugClass": "Vitamin (cobalamin)",
+        "description": "Used for treatment of anemia, malabsorption, and chronic GI disease.",
+        "reaction": "Rare injection site reactions.",
+        "doseRate": {
+          "dog": "250–1000 µg",
+          "cat": "250–1000 µg",
+          "horse": "1–2 mg",
+          "cattle": "1–2 mg",
+          "sheep": "1–2 mg",
+          "goat": "1–2 mg",
+          "poultry": null,
+          "rabbit": "250–500 µg"
+        },
+        "administrationRoute": "IM, SC",
+        "routeType": ["injection"],
+        "rabbitSafety": "safe",
+        "withdrawalPeriod": {
+          "cattle": { "meat": "0 days", "milk": "0 hours" },
+          "sheep": { "meat": "0 days", "milk": "0 hours" },
+          "goat": { "meat": "0 days", "milk": "0 hours" },
+          "poultry": { "meat": null, "eggs": null }
+        },
+        "foodAnimalRestriction": "No withdrawal required.",
+        "ageRestrictions": "Safe across all ages.",
+        "reference": "Plumb’s Veterinary Drug Handbook"
+      },
+    
+      "Xylazine": {
+        "drugClass": "Alpha-2 adrenergic agonist (sedative/analgesic)",
+        "description": "Used for sedation, analgesia, and muscle relaxation, especially in large animals.",
+        "reaction": "Bradycardia, hypotension, respiratory depression.",
+        "doseRate": {
+          "dog": 1,
+          "cat": 0.5,
+          "horse": 1.1,
+          "cattle": 0.1,
+          "sheep": 0.1,
+          "goat": 0.1,
+          "poultry": null,
+          "rabbit": 5
+        },
+        "administrationRoute": "IM, IV",
+        "routeType": ["injection"],
+        "rabbitSafety": "caution",
+        "withdrawalPeriod": {
+          "cattle": { "meat": "7 days", "milk": "72 hours" },
+          "sheep": { "meat": "7 days", "milk": "72 hours" },
+          "goat": { "meat": "7 days", "milk": "72 hours" },
+          "poultry": { "meat": null, "eggs": null }
+        },
+        "foodAnimalRestriction": "Use with extreme caution; species-sensitive dosing.",
+        "ageRestrictions": "Reduce dose in debilitated animals.",
+        "reference": "Plumb’s Veterinary Drug Handbook"
+      }          
+}

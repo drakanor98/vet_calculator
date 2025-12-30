@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Fluid Therapy Calculator</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="fluid.css">
+</head>
+
+<body>
+
+   <!-- Back arrow -->
+  <a href="index.html" class="back-link" aria-label="Back to Fluid Calculator">
+    ← Back
+  </a>
+
+  <!-- Dark mode toggle -->
+  <div class="darkmode-toggle">
+    <input type="checkbox" id="darkToggle">
+    <label for="darkToggle" class="switch"></label>
+  </div>
+
+  <div class="container">
+    <h1>Fluid Therapy Calculator</h1>
+
+    <!-- INPUT CARD -->
+    <div class="card">
+      <label>Weight</label>
+      <div class="weight-input">
+        <input type="number" id="f_weightKg" placeholder="Kg" step="0.01">
+        <span class="unit-label">kg</span>
+        <input type="number" id="f_weightLb" placeholder="Lb" step="0.01">
+        <span class="unit-label">lb</span>
+      </div>
+
+      <label>Species</label>
+      <select id="f_species">
+        <option value="">-- Select species --</option>
+        <option value="dog">Dog</option>
+        <option value="cat">Cat</option>
+        <option value="horse">Horse</option>
+        <option value="sheep">Sheep</option>
+        <option value="goat">Goat</option>
+        <option value="cow">Cattle</option>
+      </select>
+
+      <label>Estimated dehydration (%)</label>
+      <input type="number" id="dehydration" step="0.1">
+
+      <label>Ongoing losses (mL/hr)</label>
+      <input type="number" id="ongoingLoss" step="0.1">
+
+      <label>Replacement period (hours)</label>
+      <input type="number" id="hours" placeholder="24">
+
+      <label>Primary crystalloid fluid</label>
+      <select id="fluidType">
+        <option value="">-- Select fluid --</option>
+        <option value="lrs">Lactated Ringer’s</option>
+        <option value="nacl">0.9% Sodium Chloride</option>
+        <option value="plasmalyte">Plasma-Lyte A</option>
+        <option value="halfns">0.45% NaCl + Dextrose</option>
+        <option value="colloid">Synthetic colloid</option>
+      </select>
+
+      <hr class="blood-divider">
+
+      <label>
+        <input type="checkbox" id="bloodToggle">
+        Include blood transfusion
+      </label>
+
+      <div id="bloodSection" class="blood-section">
+        <label>Current PCV (%)</label>
+        <input type="number" id="currentPCV">
+
+        <label>Target PCV (%)</label>
+        <input type="number" id="targetPCV">
+
+        <label>Donor PCV (%)</label>
+        <input type="number" id="donorPCV" placeholder="40">
+      </div>
+
+      <button id="calcBtn">Calculate</button>
+    </div>
+
+    <!-- RESULTS -->
+    <div class="card" id="fluidBreakdownCard">
+      <h2>Calculation breakdown</h2>
+      <p><strong>Maintenance:</strong> <span id="maintenanceMlDay"></span> mL/day</p>
+      <p><strong>Deficit:</strong> <span id="deficitMl"></span> mL</p>
+      <p><strong>Ongoing losses:</strong> <span id="ongoingTotalMl"></span> mL</p>
+      <p><strong>Blood transfusion:</strong> <span id="bloodVolumeMl"></span> mL</p>
+      <p><strong>Total volume:</strong> <span id="totalMl"></span> mL</p>
+      <p><strong>Infusion rate:</strong> <span id="mlPerHour"></span> mL/hr</p>
+    </div>
+
+    <!-- REFERENCE LINK -->
+    <div class="card" id="referenceCard">
+      <h2>Clinical Reference & Assumptions</h2>
+      <p class="note">
+        View the formulas, fluid rates, blood volume assumptions,
+        and transfusion safety notes used in this calculation.
+      </p>
+      <a href="reference.html" class="go-btn" target="_blank">
+        📘 Read full Fluid & Blood Therapy Reference
+      </a>
+    </div>
+
+    <footer class="app-footer">
+      This calculator is a clinical aid and does not replace professional judgement.
+    </footer>
+  </div>
+
+  <script src="fluid.js"></script>
+</body>
+</html>

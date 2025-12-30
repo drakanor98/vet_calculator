@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Veterinary Calculators</title>
+
+  <!-- Main app styles -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Landing page styles -->
+  <link rel="stylesheet" href="landing.css">
+</head>
+
+<body>
+  <!-- Dark mode toggle -->
+  <div class="darkmode-toggle">
+    <input type="checkbox" id="darkToggle">
+    <label for="darkToggle" class="switch"></label>
+  </div>
+
+  <div class="container landing">
+    <h1>Veterinary Calculators</h1>
+    <p class="landing-subtitle">
+      Select the calculator you need for fast and accurate clinical decisions.
+    </p>
+
+    <div class="choices">
+      <div class="choice-card" onclick="goTo('fluid.html')">
+        <h3>Fluid Therapy Calculator</h3>
+        <p>
+          Calculate maintenance, deficit, ongoing losses and optional blood
+          transfusion with automatic infusion rate.
+        </p>
+        <a href="fluid.html" class="go-btn">Open Fluid Calculator</a>
+      </div>
+
+      <div class="choice-card" onclick="goTo('index.html')">
+        <h3>Drug Dosage Calculator</h3>
+        <p>
+          Calculate drug dose and volume using mg/kg and concentration.
+          Includes searchable drug list and dark mode.
+        </p>
+        <a href="drug.html" class="go-btn">Open Drug Calculator</a>
+      </div>
+    </div>
+
+    <footer class="app-footer">
+      Designed for veterinary professionals • Fast • Accurate • Mobile-friendly
+    </footer>
+  </div>
+
+  <script src="landing.js"></script>
+</body>
+</html>
